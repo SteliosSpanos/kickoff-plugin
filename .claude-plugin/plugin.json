@@ -1,0 +1,10 @@
+{
+  "name": "kickoff",
+  "version": "0.1.0",
+  "description": "Kick off a hackathon team: interview, lock contracts, assign work by each member's strengths, and scaffold a conflict-free repo.",
+  "author": { "name": "Stelios Spanos" },
+  "homepage": "https://github.com/YOUR_GITHUB_USER/kickoff-plugin",
+  "repository": "https://github.com/YOUR_GITHUB_USER/kickoff-plugin",
+  "license": "MIT",
+  "keywords": ["hackathon", "team", "planning", "scaffold", "kickoff"]
+}

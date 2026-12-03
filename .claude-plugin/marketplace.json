@@ -1,0 +1,11 @@
+{
+  "name": "kickoff-plugin",
+  "owner": { "name": "Stelios Spanos" },
+  "plugins": [
+    {
+      "name": "kickoff",
+      "source": "./",
+      "description": "Hackathon team kickoff: plan, assign work by strengths, scaffold a conflict-free repo."
+    }
+  ]
+}
