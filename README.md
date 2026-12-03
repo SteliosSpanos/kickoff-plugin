@@ -84,6 +84,7 @@ Real for demo:   upload,
 - **Single ownership:** every path has exactly one owner, so people add files and don't edit each other's.
 - **Hot files settled upfront:** lockfiles, route registries, and env files are set up once, with extension points.
 - **Direct-to-main by default**, with rebase-on-pull and a pre-push build check. Branches and PRs are optional.
+```
 
 ## Contributing
 
