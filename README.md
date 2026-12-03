@@ -43,6 +43,41 @@ In Claude Code, inside your (empty or existing) project folder:
 ```
 If you installed it as a plugin, the command may appear as `/kickoff:kickoff`. Type `/kick` and pick it from the menu.
 
+## Example
+
+A 4-person team at a 24-hour hackathon. Lines starting with `>` are typed by the user.
+
+### 1. Start it in an empty folder
+
+```
+~/hackathon/studybuddy $ claude
+
+> /kickoff 24h hackathon, ends tomorrow 15:00. Idea: an app where students upload
+  lecture PDFs and get auto-generated quizzes + a study plan. Team:
+  Alex (Python, FastAPI, some DevOps, senior)
+  Priya (React, Tailwind, Figma)
+  Sam (Python, ML, LLM APIs, wants to try frontend)
+  Jordan (product, pitching, some JS, beginner)
+```
+
+Kickoff checks the folder first (empty, no git repo, `gh` signed in), then asks only what's still missing, as multiple choice:
+
+```
+Demo moment   ● Upload PDF → quiz appears → answer → study plan updates (Recommended)
+Deploy        ● Vercel (web) + Render (API) (Recommended)
+Git workflow  ● Direct-to-main (Recommended for 4 people)
+Issues        ● Create GitHub issues + milestone (Recommended)
+```
+
+### 2. Architecture and contracts (the only approval step)
+
+```
+  [React app] ──► [FastAPI] ──► [Postgres]
+                      │
+                      └──► [Quiz service: PDF → text → LLM → quiz JSON]
+
+Real for demo:   upload,
+
 ## Why no merge conflicts?
 
 - **Contracts first:** shared interfaces are frozen and mocked before anyone splits off.
